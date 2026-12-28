@@ -1,7 +1,5 @@
 - Upgrade to Java 25+ (downgrader)
-- Fix breaker off/on having misaligned lights
 - Add more music discs
 - Backport conveyors from 1.20.1 version
 - Implement unused conveyor inserters and hoppers
-- Replace sfx with "nicer" ones (maybe)
-- HEI + Crafttweaker compat fix
+- GroovyScript Compat

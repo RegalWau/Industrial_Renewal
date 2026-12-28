@@ -52,7 +52,7 @@ item.industrialrenewal.cart_linkable.des0=Right click on two carts to couple
 
 #Discs
 item.industrialrenewal.record_royal_entrance.name=Music Disc
-item.industrialrenewal.record_royal_entrance.des0=Royal Entrance by Visager
+item.industrialrenewal.record_royal_entrance.des0=Visager - Royal Entrance
 
 #Blocks
 tile.industrialrenewal.alarm.name=Industrial Alarm

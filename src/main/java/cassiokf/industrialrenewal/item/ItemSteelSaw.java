@@ -12,7 +12,7 @@ import java.util.List;
 public class ItemSteelSaw extends ItemOreDict
 {
 
-    private static final int maxDamage = 64;
+    private static final int MAX_DAMAGE = 64;
 
     public ItemSteelSaw(String name, String oreName, CreativeTabs tab)
     {
@@ -20,7 +20,12 @@ public class ItemSteelSaw extends ItemOreDict
         setMaxDamage(64);
         this.setNoRepair();
         maxStackSize = 1;
-        setContainerItem(this);
+    }
+    
+    @Override
+    public boolean hasContainerItem(ItemStack stack)
+    {
+        return true;
     }
 
     public static ItemStack copyStack(ItemStack stack, int n)
@@ -32,9 +37,9 @@ public class ItemSteelSaw extends ItemOreDict
     public ItemStack getContainerItem(ItemStack stack)
     {
         int dmg = stack.getItemDamage();
-        if (dmg == maxDamage)
+        if (dmg == MAX_DAMAGE)
         {
-            return new ItemStack(stack.getItem(), 0, maxDamage);
+            return new ItemStack(stack.getItem(), 0, MAX_DAMAGE);
         }
         ItemStack tr = copyStack(stack, 1);
         tr.setItemDamage(dmg + 1);

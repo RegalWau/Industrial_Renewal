@@ -10,7 +10,7 @@ public class References {
 
     public static final String NAME = "Industrial Renewal";
 
-    public static final String VERSION = "0.21.8";
+    public static final String VERSION = "0.21.9";
 
     public static final String NETWORKCHANNEL = MODID;
 
@@ -30,5 +30,5 @@ public class References {
     public static final int ENTITY_TENDER_ID = 127;
     public static final int ENTITY_CONTAINER_SHIP = 128;
 
-    public static final String VERSION_CHECKER_URL = "https://raw.githubusercontent.com/Cassiobsk8/Industrial_Renewal/master/update.json";
+    public static final String VERSION_CHECKER_URL = "https://raw.githubusercontent.com/RegalWau/Industrial_Renewal/master/update.json";
 }

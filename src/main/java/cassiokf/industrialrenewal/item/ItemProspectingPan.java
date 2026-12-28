@@ -24,15 +24,14 @@ import java.util.List;
 
 public class ItemProspectingPan extends ItemBase
 {
-    public static final String notFound = "No deep vein found";
-    private static final String found = "Deep vein found size:";
+    public static final String NOT_FOUND = "No deep vein found";
+    private static final String FOUND = "Deep vein found size:";
 
     public ItemProspectingPan(String name, CreativeTabs tab)
     {
         super(name, tab);
         this.maxStackSize = 1;
         this.setMaxDamage(13);
-        setContainerItem(this);
         this.addPropertyOverride(new ResourceLocation("broken"), new IItemPropertyGetter()
         {
             @SideOnly(Side.CLIENT)
@@ -42,6 +41,12 @@ public class ItemProspectingPan extends ItemBase
                 return ItemProspectingPan.isEmpty(stack) ? 0.0F : 1.0F;
             }
         });
+    }
+    
+    @Override
+    public boolean hasContainerItem(ItemStack stack)
+    {
+        return true;
     }
 
     public static boolean isEmpty(ItemStack stack)
@@ -61,10 +66,10 @@ public class ItemProspectingPan extends ItemBase
             String msg;
             if (hasVein) msg = stackV.getDisplayName()
                     + " "
-                    + found
+                    + FOUND
                     + " "
                     + stackV.getCount();
-            else msg = notFound;
+            else msg = NOT_FOUND;
 
             Utils.sendChatMessage(playerIn, msg);
             panStack.setItemDamage(0);

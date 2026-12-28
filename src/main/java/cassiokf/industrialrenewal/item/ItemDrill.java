@@ -13,7 +13,12 @@ public class ItemDrill extends ItemBase
         maxStackSize = 1;
         this.maxDamage = maxDamage;
         setMaxDamage(maxDamage);
-        setContainerItem(this);
+    }
+    
+    @Override
+    public boolean hasContainerItem(ItemStack Stack)
+    {
+        return true;
     }
 
     public static ItemStack copyStack(ItemStack stack, int n)

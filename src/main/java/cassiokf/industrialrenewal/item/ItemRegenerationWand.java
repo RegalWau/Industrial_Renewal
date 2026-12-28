@@ -59,7 +59,7 @@ public class ItemRegenerationWand extends ItemBase
             {
                 ItemStack stack = OreGeneration.getChunkVein(worldIn, playerIn.getPosition());
                 String str = stack.getItem().getItemStackDisplayName(stack) + " " + stack.getCount();
-                if (stack.isEmpty()) str = ItemProspectingPan.notFound;
+                if (stack.isEmpty()) str = ItemProspectingPan.NOT_FOUND;
                 Utils.sendChatMessage(playerIn, str);
                 return new ActionResult<>(EnumActionResult.PASS, playerIn.getHeldItem(handIn));
             }
