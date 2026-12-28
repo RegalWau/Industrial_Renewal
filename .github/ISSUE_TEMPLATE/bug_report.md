@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Create a report to help us improve
+description: Create a report to help us improve
 
 ---
 
@@ -8,9 +8,9 @@ about: Create a report to help us improve
 -Minecraft Forge:
 -Industrial Renewal:
 
-**What happens:**
+**What happened:**
 
-**What should happen:**
+**What should have happened:**
 
 **Logs (if necessary):**
 
